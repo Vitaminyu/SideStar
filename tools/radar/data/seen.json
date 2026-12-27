@@ -1498,28 +1498,30 @@
     "2026-12-20",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-27"
    ],
-   "times": 5,
-   "last": "2026-12-25",
+   "times": 6,
+   "last": "2026-12-27",
    "tabs": [
     "daily"
    ],
-   "stars": 35885,
+   "stars": 38700,
    "focus": ""
   },
   "Leonxlnx/cinetic": {
    "first": "2026-12-19",
    "dates": [
     "2026-12-19",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-27"
    ],
-   "times": 2,
-   "last": "2026-12-25",
+   "times": 3,
+   "last": "2026-12-27",
    "tabs": [
     "daily"
    ],
-   "stars": 12180,
+   "stars": 13742,
    "focus": ""
   },
   "unitycatalog/unitycatalog": {
@@ -1539,14 +1541,15 @@
    "first": "2026-12-19",
    "dates": [
     "2026-12-19",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "times": 2,
-   "last": "2026-12-26",
+   "times": 3,
+   "last": "2026-12-27",
    "tabs": [
     "daily"
    ],
-   "stars": 14422,
+   "stars": 14669,
    "focus": ""
   },
   "php/php-src": {
@@ -1605,14 +1608,15 @@
   "sickn33/agentic-awesome-skills": {
    "first": "2026-12-20",
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "times": 1,
-   "last": "2026-12-20",
+   "times": 2,
+   "last": "2026-12-27",
    "tabs": [
     "daily"
    ],
-   "stars": 52146,
+   "stars": 55224,
    "focus": ""
   },
   "antirez/ds4": {
@@ -2004,7 +2008,85 @@
    ],
    "stars": 7754,
    "focus": ""
+  },
+  "RxinnotRstar/Rxinns-video-museum": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6327,
+   "focus": ""
+  },
+  "future-agi/future-agi": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6487,
+   "focus": ""
+  },
+  "agegr/pi-web": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9308,
+   "focus": ""
+  },
+  "sergebulaev/linkedin-skills": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7289,
+   "focus": ""
+  },
+  "doorlessai/explainer-video": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6769,
+   "focus": ""
+  },
+  "sai2fast/zword": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6714,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-26T00:56:39"
+ "updated_at": "2026-12-27T09:11:34"
 }

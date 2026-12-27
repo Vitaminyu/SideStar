@@ -1,0 +1,880 @@
+{
+ "date": "2026-12-27",
+ "scanned": 68,
+ "mode": "FULL",
+ "picks": [
+  {
+   "rank": 1,
+   "full_name": "Ray-lea/Argus",
+   "name": "Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "title": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "desc_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "lang": "Rust",
+   "license": "AGPL-3.0",
+   "stars": 38700,
+   "forks": 1257,
+   "gained": 11333,
+   "re_pushed": 2,
+   "score": 48,
+   "grade": "C",
+   "form": "模板主题",
+   "hours": 9,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "usage": [
+    "换成自己的内容直接发布，不用等设计",
+    "按行业改造成多套，一套一个价",
+    "当引流钩子：免费给一套，私信换全套"
+   ],
+   "how": [
+    "下载模板",
+    "把文字和图片换成自己的",
+    "按平台要求的尺寸导出"
+   ],
+   "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+   "buyer": "想快速上线一个小产品的人",
+   "why": "想快速上线一个小产品的人不是不会做，是懒得为这一步花两三天试错。你把「换成本地行业案例（餐饮/教培/门店），改文案和配色」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己发内容不用等设计，改改就发；一套模板能反复用几十次。",
+   "pack": "换 logo 配色文案，出一套同名 zip，按行业拆成多套分别定价。落地上就按这条走：换 logo 配色文案，出一套同名 zip 直接卖。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "下载模板",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/Ray-lea/Argus"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "想快速上线一个小产品的人，卡在「只是通用模板」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "换 logo 配色文案，出一套同名 zip 直接卖"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成「开箱即用版」发网盘，附中文说明"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 2,
+   "full_name": "Leonxlnx/cinetic",
+   "name": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "title": "Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+   "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+   "lang": "TypeScript",
+   "license": "MIT",
+   "stars": 13742,
+   "forks": 865,
+   "gained": 8807,
+   "re_pushed": 2,
+   "score": 78,
+   "grade": "A",
+   "form": "Agent技能",
+   "hours": 7,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接单时用它出初稿，客户改的是稿子不是空白页",
+    "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+    "改造成中文版，卖给不会写提示词的人"
+   ],
+   "how": [
+    "把技能文件放进 AI 工具的技能目录",
+    "在对话里说一句触发词",
+    "按它给的步骤走，不满意就补一句要求"
+   ],
+   "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+   "buyer": "接单的设计师和电商美工",
+   "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「改写成中文指令版，加 3 个真实场景的开场白」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+   "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "ai",
+    "needLabel": "要 AI 客户端",
+    "where": "在你的 AI 客户端里",
+    "why": "",
+    "first": "把技能文件放进 AI 工具的技能目录",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/Leonxlnx/cinetic"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "接单的设计师和电商美工，卡在「只有英文指令」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "打包成技能文件，配使用教程一起卖"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成付费专栏的一章，当引流钩子"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 3,
+   "full_name": "fastrepl/anarlog",
+   "name": "anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "title": "面向私密 meetings的开源, 本地优先 AI 笔记 pad。机器人-免费, 本地 SQLite, BYOK 和原生 Rust/GPUI 替代品到 Granola。",
+   "desc_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向私密 meetings的开源, 本地优先 AI 笔记 pad。机器人-免费, 本地 SQLite, BYOK 和原生 Rust/GPUI 替代品到 Granola。",
+   "lang": "Rust",
+   "license": "MIT",
+   "stars": 14669,
+   "forks": 1077,
+   "gained": 3827,
+   "re_pushed": 1,
+   "score": 56,
+   "grade": "B",
+   "form": "web应用",
+   "hours": 11,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务",
+    "挂在自己号里当「免费小工具」，用来引流"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+   "buyer": "想有个自己工具但不会写代码的人",
+   "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/fastrepl/anarlog"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "想有个自己工具但不会写代码的人，卡在「没有中文界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "打包部署到客户自己的服务器/域名，收一次部署费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成在线服务，按月收使用费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 4,
+   "full_name": "sickn33/agentic-awesome-skills",
+   "name": "agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "title": "面向Claude 代码, 代码 x, Cursor 与 Gemini 命令行工具的3,978+ reusable AI 智能体技能。AAS Core adds 本地 cata 日志 discovery, 智能体-owned selection 与 plan preview。命令行工具, MCP 与插件。",
+   "desc_en": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：面向Claude 代码, 代码 x, Cursor 与 Gemini 命令行工具的3,978+ reusable AI 智能体技能。AAS Core adds 本地 cata 日志 discovery, 智能体-owned selection 与 plan preview。命令行工具, MCP 与插件。",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 55224,
+   "forks": 7909,
+   "gained": 3392,
+   "re_pushed": 0,
+   "score": 62,
+   "grade": "B",
+   "form": "Agent技能",
+   "hours": 5,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [
+    "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+    "改造成中文版，卖给不会写提示词的人",
+    "当课程或付费专栏的核心案例，边讲边演示"
+   ],
+   "how": [
+    "把技能文件放进 AI 工具的技能目录",
+    "在对话里说一句触发词",
+    "按它给的步骤走，不满意就补一句要求"
+   ],
+   "gap": "整理成可直接安装的技能包，附使用截图",
+   "buyer": "天天用 AI 干活、但不知道装什么的人",
+   "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「整理成可直接安装的技能包，附使用截图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+   "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：做成付费专栏的一章，当引流钩子。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "ai",
+    "needLabel": "要 AI 客户端",
+    "where": "在你的 AI 客户端里",
+    "why": "",
+    "first": "把技能文件放进 AI 工具的技能目录",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/sickn33/agentic-awesome-skills"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "天天用 AI 干活、但不知道装什么的人，卡在「没有打包成技能」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成付费专栏的一章，当引流钩子"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接企业内训，教团队把这套装上"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 5,
+   "full_name": "RxinnotRstar/Rxinns-video-museum",
+   "name": "Rxinns-video-museum",
+   "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+   "title": "收录某些奇怪的视频。",
+   "desc_en": "收录某些奇怪的视频。",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：收录某些奇怪的视频。",
+   "lang": "JavaScript",
+   "license": "",
+   "stars": 6327,
+   "forks": 390,
+   "gained": 930,
+   "re_pushed": 0,
+   "score": 66,
+   "grade": "A",
+   "form": "引擎库",
+   "hours": 6,
+   "risk": "没有 LICENSE 文件，严格说不能商用",
+   "suspect": "",
+   "usage": [
+    "批量出素材/封面/字幕，一个晚上干完一周的量",
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+   "buyer": "做短视频的剪辑号",
+   "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「包一层网页界面，让不会写代码的人点两下就能用」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/RxinnotRstar/Rxinns-video-museum"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "做短视频的剪辑号，卡在「只有代码没有界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 6,
+   "full_name": "future-agi/future-agi",
+   "name": "future-agi",
+   "url": "https://github.com/future-agi/future-agi",
+   "title": "开源, 端到端平台面向 evaluating, observing, 与 improving LLM 与 AI 智能体应用. Tracing · Evals · Simulations · 数据集 · 网关 · Guardrails. Self-托管 able. Apache 2.0",
+   "desc_en": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：开源, 端到端平台面向 evaluating, observing, 与 improving LLM 与 AI 智能体应用. Tracing · Evals · Simulations · 数据集 · 网关 · Guardrails. Self-托管 able. Apache 2.0",
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "stars": 6487,
+   "forks": 800,
+   "gained": 906,
+   "re_pushed": 0,
+   "score": 62,
+   "grade": "B",
+   "form": "模型数据",
+   "hours": 5,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "在自己机器上跑起来，做批量处理",
+    "做成在线服务，按次或按月收费",
+    "先跑通效果，写成测评内容赚流量"
+   ],
+   "how": [
+    "准备显卡和环境",
+    "下载权重/数据",
+    "按示例脚本跑第一次推理"
+   ],
+   "gap": "做成一键安装包，环境和参数全预设好",
+   "buyer": "要跑模型但搞不定环境和参数的人",
+   "why": "要跑模型但搞不定环境和参数的人不是不会做，是懒得为这一步花两三天试错。你把「做成一键安装包，环境和参数全预设好」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "先在自己机器上跑通，摸清效果边界，再拿这个能力去接单——试错成本全在自己电脑上，不花钱。",
+   "pack": "做成一键安装包 + 中文说明书；再开代跑服务，按调用次数收。落地上就按这条走：做成一键安装包 + 中文说明书。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "准备显卡和环境",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/future-agi/future-agi"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "要跑模型但搞不定环境和参数的人，卡在「部署门槛太高」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成一键安装包 + 中文说明书"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "按调用次数做代跑服务"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 7,
+   "full_name": "agegr/pi-web",
+   "name": "pi-web",
+   "url": "https://github.com/agegr/pi-web",
+   "title": "面向pi coding 智能体的网页界面",
+   "desc_en": "Web UI for the pi coding agent",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向pi coding 智能体的网页界面",
+   "lang": "TypeScript",
+   "license": "MIT",
+   "stars": 9308,
+   "forks": 1418,
+   "gained": 157,
+   "re_pushed": 0,
+   "score": 67,
+   "grade": "A",
+   "form": "web应用",
+   "hours": 2,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务",
+    "挂在自己号里当「免费小工具」，用来引流"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "部署一个公开 demo，让人先玩再决定买不买",
+   "buyer": "想有个自己工具但不会写代码的人",
+   "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
+   "try": {
+    "minutes": 30,
+    "effort": "半小时左右",
+    "level": 1,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/agegr/pi-web"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "想有个自己工具但不会写代码的人，卡在「没有在线演示」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成在线服务，按月收使用费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "连部署带教一次，做成「一天陪跑」按次收"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 8,
+   "full_name": "sergebulaev/linkedin-skills",
+   "name": "linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "title": "Claude 技能面向 LinkedIn. 12 Claude 代码与代码 x 技能写作 human-声音 ing LinkedIn posts, craft comments get noticed, 分析你的 feed, 与搭建发布 cadence, 全部从你的 terminal. 内容引擎 ering 由 Creative 内容 Crafts. MIT",
+   "desc_en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Claude 技能面向 LinkedIn. 12 Claude 代码与代码 x 技能写作 human-声音 ing LinkedIn posts, craft comments get noticed, 分析你的 feed, 与搭建发布 cadence, 全部从你的 terminal. 内容引擎 ering 由 Creative 内容 Crafts. MIT",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 7289,
+   "forks": 1119,
+   "gained": 71,
+   "re_pushed": 0,
+   "score": 70,
+   "grade": "A",
+   "form": "Agent技能",
+   "hours": 1,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+    "改造成中文版，卖给不会写提示词的人",
+    "当课程或付费专栏的核心案例，边讲边演示"
+   ],
+   "how": [
+    "把技能文件放进 AI 工具的技能目录",
+    "在对话里说一句触发词",
+    "按它给的步骤走，不满意就补一句要求"
+   ],
+   "gap": "做前后对比案例，让人一眼看出差别",
+   "buyer": "天天用 AI 干活、但不知道装什么的人",
+   "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「做前后对比案例，让人一眼看出差别」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+   "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：接企业内训，教团队把这套装上。",
+   "try": {
+    "minutes": 10,
+    "effort": "10 分钟内",
+    "level": 0,
+    "need": "ai",
+    "needLabel": "要 AI 客户端",
+    "where": "在你的 AI 客户端里",
+    "why": "",
+    "first": "把技能文件放进 AI 工具的技能目录",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/sergebulaev/linkedin-skills"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "天天用 AI 干活、但不知道装什么的人，卡在「没有效果对比」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "接企业内训，教团队把这套装上"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成定制版：按客户业务流程改一遍，单独报价"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 9,
+   "full_name": "doorlessai/explainer-video",
+   "name": "explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "title": "100+ viral YouTube 3D 和动画 channels (Vox, Kurzgesagt, Fern, 3Blue1Brown 和更多) 在 pure Three.js 和 Canvas 代码 — $0 AI 视频 cost的Re 创建 visual 样式。面向Claude 代码, 代码 x, Antigravity 和 Cursor的技能。",
+   "desc_en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：100+ viral YouTube 3D 和动画 channels (Vox, Kurzgesagt, Fern, 3Blue1Brown 和更多) 在 pure Three.js 和 Canvas 代码 — $0 AI 视频 cost的Re 创建 visual 样式。面向Claude 代码, 代码 x, Antigravity 和 Cursor的技能。",
+   "lang": "HTML",
+   "license": "MIT",
+   "stars": 6769,
+   "forks": 1078,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 77,
+   "grade": "A",
+   "form": "Agent技能",
+   "hours": 5,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "批量出素材/封面/字幕，一个晚上干完一周的量",
+    "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+    "改造成中文版，卖给不会写提示词的人"
+   ],
+   "how": [
+    "把技能文件放进 AI 工具的技能目录",
+    "在对话里说一句触发词",
+    "按它给的步骤走，不满意就补一句要求"
+   ],
+   "gap": "把示例换成国内的活（公众号/小红书/电商），别用国外 demo",
+   "buyer": "做短视频的剪辑号",
+   "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「把示例换成国内的活（公众号/小红书/电商），别用国外 demo」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+   "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：做成定制版：按客户业务流程改一遍，单独报价。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "ai",
+    "needLabel": "要 AI 客户端",
+    "where": "在你的 AI 客户端里",
+    "why": "",
+    "first": "把技能文件放进 AI 工具的技能目录",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/doorlessai/explainer-video"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "做短视频的剪辑号，卡在「场景全是国外的」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成定制版：按客户业务流程改一遍，单独报价"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成定制版：按客户业务流程改一遍，单独报价"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 10,
+   "full_name": "sai2fast/zword",
+   "name": "zword",
+   "url": "https://github.com/sai2fast/zword",
+   "title": "面向AI 智能体的reverse 引擎 ering 引擎构建。Decompile whole binaries 在 seconds; 每个 answer 是 backed 由 original bytes。",
+   "desc_en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向AI 智能体的reverse 引擎 ering 引擎构建。Decompile whole binaries 在 seconds; 每个 answer 是 backed 由 original bytes。",
+   "lang": "Rust",
+   "license": "Apache-2.0",
+   "stars": 6714,
+   "forks": 842,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 71,
+   "grade": "A",
+   "form": "引擎库",
+   "hours": 8,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：接单代跑：客户给需求，你出结果。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/sai2fast/zword"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "要用这套能力但搞不定环境的人，卡在「没有中文上手文档」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成中文教程 + 成品包，走知识付费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "immich-app/immich",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "hacksider/Deep-Live-Cam",
+   "reason": "4 天前（2026-12-23）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "opendatalab/MinerU",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "reason": "2 天前（2026-12-25）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "alibaba/open-code-review",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "walidboulanouar/freefall",
+   "reason": "3 天前（2026-12-24）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "HKUDS/Vibe-Trading",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "wrong-nebula/sculta",
+   "reason": "4 天前（2026-12-23）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "meta/astryx",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "anthropics/rattle",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "mlflow/mlflow",
+   "reason": "1 天前（2026-12-26）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "thesysdev/openui",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "Thysrael/Horizon",
+   "reason": "2 天前（2026-12-25）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "google/or-tools",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "NVIDIA/garak",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "reason": "4 天前（2026-12-23）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "deepseek-ai/3FS",
+   "reason": "5 天前（2026-12-22）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "anthropics/claude-code-action",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "google-gemini/demolab",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "google/GNM",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "HKUDS/Game-Anything",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "Jakubantalik/transitions.dev",
+   "reason": "4 天前（2026-12-23）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "0x0funky/agent-sprite-forge",
+   "reason": "1 天前（2026-12-26）推过，冷却 7 天内不重推",
+   "desc": ""
+  }
+ ],
+ "stats": {
+  "count": 10,
+  "gain": 29423,
+  "strong": 0,
+  "avg_score": 65.7,
+  "quick": 1,
+  "nocode": 2,
+  "noinstall": 4
+ },
+ "built_at": "2026-12-27T09:11:34",
+ "asof": "09:11"
+}

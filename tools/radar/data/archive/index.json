@@ -482,7 +482,28 @@
     "saadkamal/opensky",
     "nvdriver/nvdriver"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 68,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Ray-lea/Argus",
+    "Leonxlnx/cinetic",
+    "fastrepl/anarlog",
+    "sickn33/agentic-awesome-skills",
+    "RxinnotRstar/Rxinns-video-museum",
+    "future-agi/future-agi",
+    "agegr/pi-web",
+    "sergebulaev/linkedin-skills",
+    "doorlessai/explainer-video",
+    "sai2fast/zword"
+   ]
   }
  ],
- "updated_at": "2026-12-26T00:56:39"
+ "updated_at": "2026-12-27T09:11:34"
 }
