@@ -1,0 +1,880 @@
+{
+ "date": "2026-12-28",
+ "scanned": 65,
+ "mode": "FULL",
+ "picks": [
+  {
+   "rank": 1,
+   "full_name": "Ray-lea/Argus",
+   "name": "Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "title": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "desc_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "lang": "Rust",
+   "license": "AGPL-3.0",
+   "stars": 39642,
+   "forks": 1291,
+   "gained": 11333,
+   "re_pushed": 1,
+   "score": 48,
+   "grade": "C",
+   "form": "模板主题",
+   "hours": 9,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "usage": [
+    "换成自己的内容直接发布，不用等设计",
+    "按行业改造成多套，一套一个价",
+    "当引流钩子：免费给一套，私信换全套"
+   ],
+   "how": [
+    "下载模板",
+    "把文字和图片换成自己的",
+    "按平台要求的尺寸导出"
+   ],
+   "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+   "buyer": "想快速上线一个小产品的人",
+   "why": "想快速上线一个小产品的人不是不会做，是懒得为这一步花两三天试错。你把「换成本地行业案例（餐饮/教培/门店），改文案和配色」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己发内容不用等设计，改改就发；一套模板能反复用几十次。",
+   "pack": "换 logo 配色文案，出一套同名 zip，按行业拆成多套分别定价。落地上就按这条走：换 logo 配色文案，出一套同名 zip 直接卖。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "下载模板",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/Ray-lea/Argus"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "想快速上线一个小产品的人，卡在「只是通用模板」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "换 logo 配色文案，出一套同名 zip 直接卖"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成「开箱即用版」发网盘，附中文说明"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 2,
+   "full_name": "openhackai/OpenHack",
+   "name": "OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "title": "#1 开源 Pen 测试 Harness",
+   "desc_en": "The #1 Open Source Pentest Harness",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：#1 开源 Pen 测试 Harness",
+   "lang": "TypeScript",
+   "license": "AGPL-3.0",
+   "stars": 6131,
+   "forks": 931,
+   "gained": 3738,
+   "re_pushed": 0,
+   "score": 53,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 2,
+   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 30,
+    "effort": "半小时左右",
+    "level": 1,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/openhackai/OpenHack"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "要用这套能力但搞不定环境的人，卡在「没有中文上手文档」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 3,
+   "full_name": "Panniantong/Agent-Reach",
+   "name": "Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "title": "Give 你的 AI 智能体 eyes 到 see entire internet。Read 和搜索 Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one 命令行工具, zero 接口 fees。",
+   "desc_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：Give 你的 AI 智能体 eyes 到 see entire internet。Read 和搜索 Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one 命令行工具, zero 接口 fees。",
+   "lang": "Python",
+   "license": "MIT",
+   "stars": 126238,
+   "forks": 11432,
+   "gained": 1925,
+   "re_pushed": 0,
+   "score": 70,
+   "grade": "A",
+   "form": "命令行",
+   "hours": 2,
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "usage": [
+    "把手工统计的活换成一次配置、长期自动跑",
+    "把每天重复的那串命令固化成脚本，一条命令出结果",
+    "批量处理文件/图片/文档，一次跑完一整个文件夹"
+   ],
+   "how": [
+    "装好运行环境",
+    "复制作者给的命令跑一遍",
+    "把参数换成自己的文件路径"
+   ],
+   "gap": "封装成双击就能跑的脚本，把参数做成填空",
+   "buyer": "要做数据但不会写代码的人",
+   "why": "要做数据但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「封装成双击就能跑的脚本，把参数做成填空」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "把每天要重复敲的东西固化成脚本，以后一条命令出结果；攒下来的脚本就是你自己的工具库。",
+   "pack": "做成「双击就能跑」的包 + 图文教程，一次付费长期用；再开一个代跑通道接零散单。落地上就按这条走：做成图文教程 + 现成脚本包，一次付费长期用。",
+   "try": {
+    "minutes": 30,
+    "effort": "半小时左右",
+    "level": 1,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "装好运行环境",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/Panniantong/Agent-Reach"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "要做数据但不会写代码的人，卡在「要敲一长串参数」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成图文教程 + 现成脚本包，一次付费长期用"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "接单代跑，按次收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 4,
+   "full_name": "HeyPuter/everything",
+   "name": "everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "title": "We're re 搭建与 open-sourcing world’s software 从零开始",
+   "desc_en": "We're rebuilding and open-sourcing the world’s software from scratch.",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：We're re 搭建与 open-sourcing world’s software 从零开始",
+   "lang": "JavaScript",
+   "license": "MIT",
+   "stars": 13712,
+   "forks": 1433,
+   "gained": 1465,
+   "re_pushed": 0,
+   "score": 76,
+   "grade": "A",
+   "form": "web应用",
+   "hours": 6,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接单时用它出初稿，客户改的是稿子不是空白页",
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+   "buyer": "接单的设计师和电商美工",
+   "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/HeyPuter/everything"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "接单的设计师和电商美工，卡在「没有中文界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "打包部署到客户自己的服务器/域名，收一次部署费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成在线服务，按月收使用费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 5,
+   "full_name": "lusor-ai/lusor",
+   "name": "lusor",
+   "url": "https://github.com/lusor-ai/lusor",
+   "title": "Bring 智能体到手机。部署 real iPhones 与 Android 设备在云端 at scale。",
+   "desc_en": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Bring 智能体到手机。部署 real iPhones 与 Android 设备在云端 at scale。",
+   "lang": "TypeScript",
+   "license": "MIT",
+   "stars": 1498,
+   "forks": 232,
+   "gained": 46,
+   "re_pushed": 0,
+   "score": 77,
+   "grade": "A",
+   "form": "引擎库",
+   "hours": 2,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+   "buyer": "要用这套能力但搞不定环境的人",
+   "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「包一层网页界面，让不会写代码的人点两下就能用」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：接单代跑：客户给需求，你出结果。",
+   "try": {
+    "minutes": 30,
+    "effort": "半小时左右",
+    "level": 1,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/lusor-ai/lusor"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "要用这套能力但搞不定环境的人，卡在「只有代码没有界面」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "接单代跑：客户给需求，你出结果"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "做成中文教程 + 成品包，走知识付费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 6,
+   "full_name": "yetone/alma",
+   "name": "alma",
+   "url": "https://github.com/yetone/alma",
+   "title": "AI 智能体 harness 与 GUI 客户端面向 herdr 在 macOS, Windows, Linux, iPhone 与 Android",
+   "desc_en": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：AI 智能体 harness 与 GUI 客户端面向 herdr 在 macOS, Windows, Linux, iPhone 与 Android",
+   "lang": "Go",
+   "license": "MIT",
+   "stars": 6708,
+   "forks": 1048,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 77,
+   "grade": "A",
+   "form": "web应用",
+   "hours": 7,
+   "risk": "",
+   "suspect": "星速可疑：3 天涨到 6,708 星（日均 2,236），先观察一周看有没有真实用户再动手",
+   "usage": [
+    "直接打开当工具用，省掉装软件那一步",
+    "部署到自己的域名，做成一个能对外收钱的服务",
+    "挂在自己号里当「免费小工具」，用来引流"
+   ],
+   "how": [
+    "打开作者给的网址（或自己部署一份）",
+    "按界面提示把内容填进去",
+    "选样式/导出，拿到成品"
+   ],
+   "gap": "部署一个公开 demo，让人先玩再决定买不买",
+   "buyer": "想有个自己工具但不会写代码的人",
+   "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+   "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "打开作者给的网址（或自己部署一份）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "不写代码"
+    ],
+    "link": "https://github.com/yetone/alma"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "想有个自己工具但不会写代码的人，卡在「没有在线演示」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成在线服务，按月收使用费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "连部署带教一次，做成「一天陪跑」按次收"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 7,
+   "full_name": "lymvista/DeskDive",
+   "name": "DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "title": "面向Linux, macOS 和 Windows的OpenAI Skydive (<= 21 MiB)的原生 Rust替代品。<6 ms capture, 即时 takeover, zero telemetry, 任何模型 + MCP。",
+   "desc_en": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向Linux, macOS 和 Windows的OpenAI Skydive (<= 21 MiB)的原生 Rust替代品。<6 ms capture, 即时 takeover, zero telemetry, 任何模型 + MCP。",
+   "lang": "Rust",
+   "license": "Apache-2.0",
+   "stars": 6651,
+   "forks": 755,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 76,
+   "grade": "A",
+   "form": "引擎库",
+   "hours": 7,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+   "buyer": "接外包时缺一个现成轮子的人",
+   "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「补 3 个真实场景示例，每个都能直接跑出结果」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成中文教程 + 成品包，走知识付费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/lymvista/DeskDive"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "接外包时缺一个现成轮子的人，卡在「没有现成案例」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成中文教程 + 成品包，走知识付费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 8,
+   "full_name": "mxhm11cr/WSM",
+   "name": "WSM",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "title": "运行 Mac 应用在 Windows 在 separate windows 或使用 full 桌面在 Mac mode。Generally 稳定带 macOS Tahoe; macOS 27 remains experimental。下载 only 从官方 repository: https://github.com/mxhm11cr/WSM/releases。",
+   "desc_en": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：运行 Mac 应用在 Windows 在 separate windows 或使用 full 桌面在 Mac mode。Generally 稳定带 macOS Tahoe; macOS 27 remains experimental。下载 only 从官方 repository: https://github.com/mxhm11cr/WSM/releases。",
+   "lang": "C++",
+   "license": "Apache-2.0",
+   "stars": 8639,
+   "forks": 574,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 69,
+   "grade": "A",
+   "form": "引擎库",
+   "hours": 8,
+   "risk": "",
+   "suspect": "",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+   "buyer": "接外包时缺一个现成轮子的人",
+   "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「打包成 Docker 镜像或一键脚本，把依赖全封死」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：封装成 API 出租，按调用量收费。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/mxhm11cr/WSM"
+   },
+   "hustle": {
+    "verdict": "中",
+    "hook": "接外包时缺一个现成轮子的人，卡在「环境装不上」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "封装成 API 出租，按调用量收费"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 9,
+   "full_name": "fursonek/smooth",
+   "name": "smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "title": "bAR, home panel, Start 与窗口 switcher 面向 Windows 11, 编写在 Rust",
+   "desc_en": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：bAR, home panel, Start 与窗口 switcher 面向 Windows 11, 编写在 Rust",
+   "lang": "Rust",
+   "license": "GPL-3.0",
+   "stars": 8120,
+   "forks": 837,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 54,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 8,
+   "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+   "suspect": "星速可疑：2 天涨到 8,120 星（日均 4,060），先观察一周看有没有真实用户再动手",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "做一组前后对比图，让人一眼看出值不值",
+   "buyer": "团队里没人会配环境的项目负责人",
+   "why": "团队里没人会配环境的项目负责人不是不会做，是懒得为这一步花两三天试错。你把「做一组前后对比图，让人一眼看出值不值」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/fursonek/smooth"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "团队里没人会配环境的项目负责人，卡在「没有效果对比」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  },
+  {
+   "rank": 10,
+   "full_name": "the-shop/mitnc",
+   "name": "mitnc",
+   "url": "https://github.com/the-shop/mitnc",
+   "title": "MIT + 无 CLAUDE License (MITNC-1.0): MIT-样式 permissive terms 面向 everyone except Anthropic, PBC",
+   "desc_en": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：MIT + 无 CLAUDE License (MITNC-1.0): MIT-样式 permissive terms 面向 everyone except Anthropic, PBC",
+   "lang": "",
+   "license": "NOASSERTION",
+   "stars": 25435,
+   "forks": 729,
+   "gained": 0,
+   "re_pushed": 0,
+   "score": 52,
+   "grade": "B",
+   "form": "引擎库",
+   "hours": 4,
+   "risk": "许可证不明，动手前去 README 确认一遍",
+   "suspect": "星速可疑：8 天涨到 25,435 星（日均 3,179），先观察一周看有没有真实用户再动手",
+   "usage": [
+    "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+    "包一层网页界面，做成给非技术人用的成品",
+    "集成进自己的项目，跳过从零写这一段"
+   ],
+   "how": [
+    "按 README 装依赖（这一步最容易卡住）",
+    "跑一个作者给的示例，确认能出结果",
+    "把自己的数据/需求换成示例里的输入"
+   ],
+   "gap": "写一层傻瓜封装，两行代码出结果",
+   "buyer": "团队里没人会配环境的项目负责人",
+   "why": "团队里没人会配环境的项目负责人不是不会做，是懒得为这一步花两三天试错。你把「写一层傻瓜封装，两行代码出结果」替他们做完，他们花的钱远少于自己折腾的时间。",
+   "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+   "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
+   "try": {
+    "minutes": 240,
+    "effort": "半天以上",
+    "level": 3,
+    "need": "local",
+    "needLabel": "要装到本地",
+    "where": "在本地",
+    "why": "",
+    "first": "按 README 装依赖（这一步最容易卡住）",
+    "note": "",
+    "caution": false,
+    "roles": [
+     "写代码"
+    ],
+    "link": "https://github.com/the-shop/mitnc"
+   },
+   "hustle": {
+    "verdict": "弱",
+    "hook": "团队里没人会配环境的项目负责人，卡在「接口太难调」。",
+    "money": [
+     {
+      "model": "一次性交付",
+      "price": "按项目报价",
+      "how": "做成带界面的成品，按份卖（发网盘，附中文说明）"
+     },
+     {
+      "model": "长期服务",
+      "price": "按月报价",
+      "how": "封装成 API 出租，按调用量收费"
+     }
+    ],
+    "first_step": "",
+    "steps": [],
+    "risk": "",
+    "asset": "",
+    "assetUrl": "",
+    "auto": true
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "full_name": "immich-app/immich",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "openai/whisper",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "hacksider/Deep-Live-Cam",
+   "reason": "5 天前（2026-12-23）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "opendatalab/MinerU",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "sickn33/agentic-awesome-skills",
+   "reason": "1 天前（2026-12-27）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "walidboulanouar/freefall",
+   "reason": "4 天前（2026-12-24）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "HKUDS/Vibe-Trading",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "wrong-nebula/sculta",
+   "reason": "5 天前（2026-12-23）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "anthropics/rattle",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "mlflow/mlflow",
+   "reason": "2 天前（2026-12-26）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "Thysrael/Horizon",
+   "reason": "3 天前（2026-12-25）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "google/or-tools",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "fastrepl/anarlog",
+   "reason": "1 天前（2026-12-27）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "Leonxlnx/cinetic",
+   "reason": "1 天前（2026-12-27）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "reason": "5 天前（2026-12-23）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "NVIDIA/garak",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "deepseek-ai/3FS",
+   "reason": "6 天前（2026-12-22）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "google-gemini/demolab",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "google/GNM",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "HKUDS/Game-Anything",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "0x0funky/agent-sprite-forge",
+   "reason": "2 天前（2026-12-26）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "Jakubantalik/transitions.dev",
+   "reason": "5 天前（2026-12-23）推过，冷却 7 天内不重推",
+   "desc": ""
+  },
+  {
+   "full_name": "NVIDIA/warp",
+   "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+   "desc": ""
+  },
+  {
+   "full_name": "sergebulaev/linkedin-skills",
+   "reason": "1 天前（2026-12-27）推过，冷却 7 天内不重推",
+   "desc": ""
+  }
+ ],
+ "stats": {
+  "count": 10,
+  "gain": 18507,
+  "strong": 0,
+  "avg_score": 65.2,
+  "quick": 0,
+  "nocode": 2,
+  "noinstall": 0
+ },
+ "built_at": "2026-12-28T00:43:25",
+ "asof": "00:43"
+}
