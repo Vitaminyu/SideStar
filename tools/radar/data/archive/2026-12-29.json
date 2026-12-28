@@ -1,0 +1,1012 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 65,
+ "pools": {
+  "daily": 65,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Ray-lea/Argus",
+    "owner": "Ray-lea",
+    "owner_type": "User",
+    "name": "Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 41483,
+    "forks": 1342,
+    "watchers": 68,
+    "open_issues": 252,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "gpui",
+     "process-manager",
+     "rust",
+     "system-monitor",
+     "task-manager",
+     "windows",
+     "windows-11"
+    ],
+    "created_at": "2026-10-12T12:11:07Z",
+    "pushed_at": "2026-12-28T04:27:09Z",
+    "updated_at": "2026-12-28T17:22:38Z",
+    "size_kb": 78312,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://argustask.com",
+    "url": "https://github.com/Ray-lea/Argus",
+    "default_branch": "main",
+    "gained": 11111,
+    "since": "weekly",
+    "source": "trending",
+    "score": 48,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "模板主题",
+    "velocity": 1587.2857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只是通用模板",
+     "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "想快速上线一个小产品的人",
+     "buyer_tag": "通用",
+     "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
+     "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
+     "hours": 9,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "_bucket": "",
+    "seen_times": 7,
+    "seen_first": "2026-12-19",
+    "seen_last": "2026-12-28",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+     "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+     "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "想快速上线一个小产品的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "owner": "Leonxlnx",
+    "owner_type": "User",
+    "name": "cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 15061,
+    "forks": 949,
+    "watchers": 24,
+    "open_issues": 76,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "claude-skills",
+     "launch-video",
+     "motion-design",
+     "remotion"
+    ],
+    "created_at": "2026-09-28T22:57:22Z",
+    "pushed_at": "2026-12-26T18:28:23Z",
+    "updated_at": "2026-12-28T17:21:38Z",
+    "size_kb": 267068,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "default_branch": "main",
+    "gained": 8024,
+    "since": "weekly",
+    "source": "trending",
+    "score": 78,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 1146.2857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-12-19",
+    "seen_last": "2026-12-27",
+    "_re_pushed": 2,
+    "analy": {
+     "zh": "Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "owner": "kalil0321",
+    "owner_type": "User",
+    "name": "reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 14525,
+    "forks": 1357,
+    "watchers": 42,
+    "open_issues": 12,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2025-12-23T14:04:45Z",
+    "pushed_at": "2026-12-28T15:27:28Z",
+    "updated_at": "2026-12-28T17:20:53Z",
+    "size_kb": 53732,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://reverseapi.dev",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "default_branch": "main",
+    "gained": 7331,
+    "since": "weekly",
+    "source": "trending",
+    "score": 64,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 1047.2857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-23",
+    "seen_last": "2026-12-23",
+    "_re_pushed": 6,
+    "analy": {
+     "zh": "Reverse 引擎 er 任何网站变成 typed 接口客户端。Works 带 Claude 代码, 代码 x, Cursor 与 Open 代码。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Reverse 引擎 er 任何网站变成 typed 接口客户端。Works 带 Claude 代码, 代码 x, Cursor 与 Open 代码。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "openhackai/OpenHack",
+    "owner": "openhackai",
+    "owner_type": "Organization",
+    "name": "OpenHack",
+    "desc": "The #1 Open Source Pentest Harness",
+    "lang": "TypeScript",
+    "stars": 6422,
+    "forks": 961,
+    "watchers": 22,
+    "open_issues": 99,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "agents",
+     "ai",
+     "cybersecurity",
+     "hacking",
+     "llm",
+     "pentest",
+     "sast",
+     "security"
+    ],
+    "created_at": "2026-05-23T06:52:21Z",
+    "pushed_at": "2026-12-28T13:21:50Z",
+    "updated_at": "2026-12-28T17:20:40Z",
+    "size_kb": 12662,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://openhack.com",
+    "url": "https://github.com/openhackai/OpenHack",
+    "default_branch": "main",
+    "gained": 3707,
+    "since": "weekly",
+    "source": "trending",
+    "score": 53,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 529.5714285714286,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The #1 Open Source Pentest Harness",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-21",
+    "seen_last": "2026-12-28",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "#1 开源 Pen 测试 Harness",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：#1 开源 Pen 测试 Harness",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "owner": "deepseek-ai",
+    "owner_type": "Organization",
+    "name": "3FS",
+    "desc": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+    "lang": "C++",
+    "stars": 13038,
+    "forks": 1367,
+    "watchers": 108,
+    "open_issues": 261,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-infra",
+     "distributed-file-system",
+     "erasure-coding",
+     "kvcache",
+     "rdma"
+    ],
+    "created_at": "2025-02-27T13:36:53Z",
+    "pushed_at": "2026-12-25T06:24:54Z",
+    "updated_at": "2026-12-28T17:20:55Z",
+    "size_kb": 16489,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "default_branch": "vnext",
+    "gained": 2004,
+    "since": "weekly",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 286.2857142857143,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 9,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-22",
+    "seen_last": "2026-12-22",
+    "analy": {
+     "zh": "AI 训练与推理 workloads的high-性能 distributed 文件系统为…设计到 address challenges",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：AI 训练与推理 workloads的high-性能 distributed 文件系统为…设计到 address challenges",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "thisnick/agent-wechat",
+    "owner": "thisnick",
+    "owner_type": "User",
+    "name": "agent-wechat",
+    "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "lang": "Rust",
+    "stars": 3296,
+    "forks": 1513,
+    "watchers": 9,
+    "open_issues": 67,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-02-01T10:54:54Z",
+    "pushed_at": "2026-12-28T11:16:17Z",
+    "updated_at": "2026-12-28T17:20:23Z",
+    "size_kb": 992220,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://thisnick.github.io/agent-wechat/",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "default_branch": "main",
+    "gained": 873,
+    "since": "daily",
+    "source": "trending",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "命令行",
+    "velocity": 873.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "做自媒体的人",
+     "buyer_tag": "内容",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "做自媒体的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "owner": "ACE-Music",
+    "owner_type": "Organization",
+    "name": "ACE-Music-V1-Flash",
+    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "lang": "JavaScript",
+    "stars": 8476,
+    "forks": 459,
+    "watchers": 19,
+    "open_issues": 61,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "llama-cpp",
+     "local-ai",
+     "looped-transformer",
+     "mlx",
+     "music-generation",
+     "song-generation",
+     "text-to-audio",
+     "text-to-music",
+     "vllm"
+    ],
+    "created_at": "2026-12-11T04:21:45Z",
+    "pushed_at": "2026-12-28T11:04:23Z",
+    "updated_at": "2026-12-28T17:01:40Z",
+    "size_kb": 50631,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://acemusic.ai",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 498.5882352941176,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-22",
+    "seen_last": "2026-12-22",
+    "analy": {
+     "zh": "ACE 音乐 V1 Flash: 文本到 whole songs 在你的 own computer, streamed 快速 er than they 播放。looped 2B 大模型, DiT 与音频 de 代码 r 面向 MLX, PyTorch/vLLM 与 C++。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：ACE 音乐 V1 Flash: 文本到 whole songs 在你的 own computer, streamed 快速 er than they 播放。looped 2B 大模型, DiT 与音频 de 代码 r 面向 MLX, PyTorch/vLLM 与 C++。",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "future-agi/omega",
+    "owner": "future-agi",
+    "owner_type": "Organization",
+    "name": "omega",
+    "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "lang": "TypeScript",
+    "stars": 7176,
+    "forks": 162,
+    "watchers": 7,
+    "open_issues": 127,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-framework",
+     "ai-agents",
+     "autonomous-agents",
+     "mcp",
+     "multi-agent",
+     "open-source",
+     "python",
+     "typescript"
+    ],
+    "created_at": "2026-12-10T07:24:56Z",
+    "pushed_at": "2026-12-28T11:40:01Z",
+    "updated_at": "2026-12-28T17:22:46Z",
+    "size_kb": 299549,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://futureagi.com",
+    "url": "https://github.com/future-agi/omega",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 398.6666666666667,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Next-生成开源框架面向 long-运行, self-improving autonomous AI 智能体与智能体 teams (Apache-2.0)",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Next-生成开源框架面向 long-运行, self-improving autonomous AI 智能体与智能体 teams (Apache-2.0)",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "owner": "jonathanmuller",
+    "owner_type": "User",
+    "name": "NoModem",
+    "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "lang": "C",
+    "stars": 12193,
+    "forks": 1666,
+    "watchers": 88,
+    "open_issues": 8,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-12-17T08:51:46Z",
+    "pushed_at": "2026-12-28T17:13:58Z",
+    "updated_at": "2026-12-28T16:59:57Z",
+    "size_kb": 1791,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 47,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 1108.4545454545455,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "星速可疑：11 天涨到 12,193 星（日均 1,108），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-22",
+    "seen_last": "2026-12-22",
+    "analy": {
+     "zh": "LTE 在 $5 ESP32-S3: 无 modem chip, 无 SIM card. Wi-Fi radio becomes software-defined LTE phone 带 SoftSIM, real IP, UDP 与 TCP sockets. Includes receive-only cell scanner",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：LTE 在 $5 ESP32-S3: 无 modem chip, 无 SIM card. Wi-Fi radio becomes software-defined LTE phone 带 SoftSIM, real IP, UDP 与 TCP sockets. Includes receive-only cell scanner",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "owner": "tiann",
+    "owner_type": "User",
+    "name": "iDroid",
+    "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+    "lang": "C++",
+    "stars": 22582,
+    "forks": 2523,
+    "watchers": 147,
+    "open_issues": 648,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "android",
+     "homeview",
+     "ios",
+     "ios-on-android",
+     "ipados",
+     "macos",
+     "tvos",
+     "watchos"
+    ],
+    "created_at": "2026-12-09T12:52:57Z",
+    "pushed_at": "2026-12-28T15:29:10Z",
+    "updated_at": "2026-12-28T17:21:20Z",
+    "size_kb": 27396,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://idroid.run/",
+    "url": "https://github.com/tiann/iDroid",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 42,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 1188.5263157894738,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：19 天涨到 22,582 星（日均 1,188），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "接口太难调",
+     "change": "写一层傻瓜封装，两行代码出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-14",
+    "seen_last": "2026-12-22",
+    "analy": {
+     "zh": "运行 unmodified iOS 原生 ly 在 Android, 在 ordinary 应用. Also iPadOS, macOS, watchOS 与 tvOS. 无 root, 无 emulation",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：运行 unmodified iOS 原生 ly 在 Android, 在 ordinary 应用. Also iPadOS, macOS, watchOS 与 tvOS. 无 root, 无 emulation",
+     "gap": "写一层傻瓜封装，两行代码出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 174571
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 128296,
+    "reason": "1 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 128296,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 102867,
+    "reason": "6 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 102867,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 88046
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 55699,
+    "reason": "2 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 55699,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 46106,
+    "reason": "5 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 46106,
+    "reason": "综合 82 分（S 级），名额有限，这一期没进",
+    "score": 82
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 44544
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 41075,
+    "reason": "6 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 41075,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 34045
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30730,
+    "reason": "3 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30730,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 27420,
+    "reason": "5 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 27420,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 22378,
+    "reason": "4 天前（2026-12-25）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 22378,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "google/or-tools",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 16392
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 15105,
+    "reason": "2 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 15105,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "NVIDIA/garak",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 13604
+   },
+   {
+    "full_name": "google/GNM",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 10968
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 10384,
+    "reason": "3 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 10384,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 9862
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 8681,
+    "reason": "2 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 8681,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "NVIDIA/warp",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 8546
+   },
+   {
+    "full_name": "Jakubantalik/transitions.dev",
+    "stars": 8510,
+    "reason": "6 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Jakubantalik/transitions.dev",
+    "stars": 8510,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "21ar/open-ui",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 5924
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "stars": 4320,
+    "reason": "3 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "stars": 4320,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "lusor-ai/lusor",
+    "stars": 2391,
+    "reason": "1 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "lusor-ai/lusor",
+    "stars": 2391,
+    "reason": "综合 77 分（A 级），名额有限，这一期没进",
+    "score": 77
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-29",
+ "archived_at": "2026-12-29T01:23:36"
+}

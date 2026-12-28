@@ -524,7 +524,28 @@
     "fursonek/smooth",
     "the-shop/mitnc"
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 65,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Ray-lea/Argus",
+    "Leonxlnx/cinetic",
+    "kalil0321/reverse-api-engineer",
+    "openhackai/OpenHack",
+    "deepseek-ai/3FS",
+    "thisnick/agent-wechat",
+    "ACE-Music/ACE-Music-V1-Flash",
+    "future-agi/omega",
+    "jonathanmuller/NoModem",
+    "tiann/iDroid"
+   ]
   }
  ],
- "updated_at": "2026-12-28T00:43:25"
+ "updated_at": "2026-12-29T01:23:36"
 }

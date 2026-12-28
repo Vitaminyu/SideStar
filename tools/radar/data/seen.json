@@ -1275,14 +1275,15 @@
    "first": "2026-12-14",
    "dates": [
     "2026-12-14",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-29"
    ],
-   "times": 2,
-   "last": "2026-12-22",
+   "times": 3,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 18142,
+   "stars": 22582,
    "focus": ""
   },
   "horizon-rust/horizon": {
@@ -1501,14 +1502,15 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
-   "times": 7,
-   "last": "2026-12-28",
+   "times": 8,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 39642,
+   "stars": 41483,
    "focus": ""
   },
   "Leonxlnx/cinetic": {
@@ -1516,14 +1518,15 @@
    "dates": [
     "2026-12-19",
     "2026-12-25",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-29"
    ],
-   "times": 3,
-   "last": "2026-12-27",
+   "times": 4,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 13742,
+   "stars": 15061,
    "focus": ""
   },
   "unitycatalog/unitycatalog": {
@@ -1651,14 +1654,15 @@
    "first": "2026-12-21",
    "dates": [
     "2026-12-21",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
-   "times": 2,
-   "last": "2026-12-28",
+   "times": 3,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 6131,
+   "stars": 6422,
    "focus": ""
   },
   "HiveForensics-AI/knolo-core": {
@@ -1743,14 +1747,15 @@
   "deepseek-ai/3FS": {
    "first": "2026-12-22",
    "dates": [
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-29"
    ],
-   "times": 1,
-   "last": "2026-12-22",
+   "times": 2,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 11448,
+   "stars": 13038,
    "focus": ""
   },
   "MengTo/Skills": {
@@ -1808,40 +1813,43 @@
   "ACE-Music/ACE-Music-V1-Flash": {
    "first": "2026-12-22",
    "dates": [
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-29"
    ],
-   "times": 1,
-   "last": "2026-12-22",
+   "times": 2,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 7055,
+   "stars": 8476,
    "focus": ""
   },
   "jonathanmuller/NoModem": {
    "first": "2026-12-22",
    "dates": [
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-29"
    ],
-   "times": 1,
-   "last": "2026-12-22",
+   "times": 2,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 9039,
+   "stars": 12193,
    "focus": ""
   },
   "kalil0321/reverse-api-engineer": {
    "first": "2026-12-23",
    "dates": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-29"
    ],
-   "times": 1,
-   "last": "2026-12-23",
+   "times": 2,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 7356,
+   "stars": 14525,
    "focus": ""
   },
   "hacksider/Deep-Live-Cam": {
@@ -2168,7 +2176,33 @@
    ],
    "stars": 8120,
    "focus": ""
+  },
+  "thisnick/agent-wechat": {
+   "first": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "times": 1,
+   "last": "2026-12-29",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3296,
+   "focus": ""
+  },
+  "future-agi/omega": {
+   "first": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "times": 1,
+   "last": "2026-12-29",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7176,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-28T00:43:25"
+ "updated_at": "2026-12-29T01:23:36"
 }
