@@ -1,0 +1,1072 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 65,
+ "pools": {
+  "daily": 65,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "owner": "kalil0321",
+    "owner_type": "User",
+    "name": "reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 15252,
+    "forks": 1432,
+    "watchers": 44,
+    "open_issues": 19,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2025-12-23T14:04:45Z",
+    "pushed_at": "2026-12-28T15:27:28Z",
+    "updated_at": "2026-12-29T17:36:32Z",
+    "size_kb": 53732,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://reverseapi.dev",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "default_branch": "main",
+    "gained": 7825,
+    "since": "weekly",
+    "source": "trending",
+    "score": 64,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 1117.857142857143,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-23",
+    "seen_last": "2026-12-29",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "Reverse 引擎 er 任何网站变成 typed 接口客户端。Works 带 Claude 代码, 代码 x, Cursor 与 Open 代码。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Reverse 引擎 er 任何网站变成 typed 接口客户端。Works 带 Claude 代码, 代码 x, Cursor 与 Open 代码。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "owner": "Leonxlnx",
+    "owner_type": "User",
+    "name": "cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 15670,
+    "forks": 1007,
+    "watchers": 23,
+    "open_issues": 81,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "claude-skills",
+     "launch-video",
+     "motion-design",
+     "remotion"
+    ],
+    "created_at": "2026-09-28T22:57:22Z",
+    "pushed_at": "2026-12-26T18:28:23Z",
+    "updated_at": "2026-12-29T17:35:39Z",
+    "size_kb": 267068,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "default_branch": "main",
+    "gained": 6968,
+    "since": "weekly",
+    "source": "trending",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 995.4285714285714,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "_bucket": "",
+    "seen_times": 4,
+    "seen_first": "2026-12-19",
+    "seen_last": "2026-12-29",
+    "_re_pushed": 1,
+    "analy": {
+     "zh": "Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Cinematic launch films 与 motion 设计从代码, directed 由你的 coding 智能体",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "owner": "hacksider",
+    "owner_type": "User",
+    "name": "Deep-Live-Cam",
+    "desc": "real time face swap and one-click video deepfake with only a single image",
+    "lang": "Python",
+    "stars": 103192,
+    "forks": 14964,
+    "watchers": 595,
+    "open_issues": 61,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai",
+     "ai-deep-fake",
+     "ai-face",
+     "ai-webcam",
+     "artificial-intelligence",
+     "deep-fake",
+     "deepfake",
+     "deepfake-webcam",
+     "faceswap",
+     "fake-webcam",
+     "gan",
+     "real-time-deepfake",
+     "realtime",
+     "realtime-deepfake",
+     "realtime-face-changer",
+     "video-deepfake",
+     "webcam",
+     "webcamera"
+    ],
+    "created_at": "2023-09-24T13:19:31Z",
+    "pushed_at": "2026-12-27T06:15:11Z",
+    "updated_at": "2026-12-29T17:30:54Z",
+    "size_kb": 156397,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://deeplivecam.net/",
+    "url": "https://github.com/hacksider/Deep-Live-Cam",
+    "default_branch": "main",
+    "gained": 2978,
+    "since": "weekly",
+    "source": "trending",
+    "score": 50,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 425.42857142857144,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "real time face swap and one-click video deepfake with only a single image",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-23",
+    "seen_last": "2026-12-23",
+    "analy": {
+     "zh": "实时 face swap 与一键视频 deepfake 带 only single 图片",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：实时 face swap 与一键视频 deepfake 带 only single 图片",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "owner": "fastrepl",
+    "owner_type": "Organization",
+    "name": "anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": 15308,
+    "forks": 1112,
+    "watchers": 44,
+    "open_issues": 63,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-notetaker",
+     "byok",
+     "gpui",
+     "local-first",
+     "mcp",
+     "meeting-notes",
+     "notetaking",
+     "open-source",
+     "privacy",
+     "rust",
+     "sqlite",
+     "typescript",
+     "whisper"
+    ],
+    "created_at": "2024-12-09T02:51:21Z",
+    "pushed_at": "2026-12-29T17:36:14Z",
+    "updated_at": "2026-12-29T17:35:18Z",
+    "size_kb": 1044403,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://anarlog.so",
+    "url": "https://github.com/fastrepl/anarlog",
+    "default_branch": "main",
+    "gained": 2923,
+    "since": "weekly",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 417.57142857142856,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-12-19",
+    "seen_last": "2026-12-27",
+    "_re_pushed": 3,
+    "analy": {
+     "zh": "面向私密 meetings的开源, 本地优先 AI 笔记 pad。机器人-免费, 本地 SQLite, BYOK 和原生 Rust/GPUI 替代品到 Granola。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向私密 meetings的开源, 本地优先 AI 笔记 pad。机器人-免费, 本地 SQLite, BYOK 和原生 Rust/GPUI 替代品到 Granola。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "pbakaus/impeccable",
+    "owner": "pbakaus",
+    "owner_type": "User",
+    "name": "impeccable",
+    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "lang": "Rust",
+    "stars": 132746,
+    "forks": 8141,
+    "watchers": 222,
+    "open_issues": 79,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai",
+     "anti-slop",
+     "design",
+     "slop"
+    ],
+    "created_at": "2025-11-16T01:52:04Z",
+    "pushed_at": "2026-12-29T15:40:39Z",
+    "updated_at": "2026-12-29T17:33:07Z",
+    "size_kb": 1014471,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://impeccable.style",
+    "url": "https://github.com/pbakaus/impeccable",
+    "default_branch": "main",
+    "gained": 528,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 528.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向你的 coding 智能体的设计 vocabulary。Steer 带 polish 与 bolder, review 带 critique 与 audit, catch AI slop before 它 ships。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：面向你的 coding 智能体的设计 vocabulary。Steer 带 polish 与 bolder, review 带 critique 与 audit, catch AI slop before 它 ships。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "shinyobjectz/raea",
+    "owner": "shinyobjectz",
+    "owner_type": "User",
+    "name": "raea",
+    "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "lang": "TypeScript",
+    "stars": 7417,
+    "forks": 580,
+    "watchers": 18,
+    "open_issues": 19,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "3d",
+     "agent-skills",
+     "ai-agents",
+     "ai-video",
+     "bevy",
+     "claude-code",
+     "game-engine",
+     "gpu",
+     "linux",
+     "macos",
+     "motion-design",
+     "motion-graphics",
+     "react",
+     "rust",
+     "typescript",
+     "video-editing",
+     "video-rendering",
+     "wgpu",
+     "windows"
+    ],
+    "created_at": "2026-10-18T18:08:48Z",
+    "pushed_at": "2026-12-29T16:24:16Z",
+    "updated_at": "2026-12-29T17:36:53Z",
+    "size_kb": 159107,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://raea.io",
+    "url": "https://github.com/shinyobjectz/raea",
+    "default_branch": "main",
+    "gained": 222,
+    "since": "daily",
+    "source": "trending",
+    "score": 43,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "Agent技能",
+    "velocity": 222.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "渲染 Anything 引擎: tell 你的 AI what 到制作. 视频, motion 图形 ics, 3D 与游戏 as React 与 TypeScript, 渲染 ed 在你的 own GPU. Rust + Bevy, macOS, Linux 与 Windows",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：渲染 Anything 引擎: tell 你的 AI what 到制作. 视频, motion 图形 ics, 3D 与游戏 as React 与 TypeScript, 渲染 ed 在你的 own GPU. Rust + Bevy, macOS, Linux 与 Windows",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Bndrwe/bob",
+    "owner": "Bndrwe",
+    "owner_type": "User",
+    "name": "bob",
+    "desc": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+    "lang": "Python",
+    "stars": 4810,
+    "forks": 440,
+    "watchers": 16,
+    "open_issues": 86,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "3d",
+     "agents",
+     "ai-agents",
+     "cad",
+     "llm-tools",
+     "mcp",
+     "path-tracing",
+     "rattle",
+     "render",
+     "rendering"
+    ],
+    "created_at": "2026-12-18T20:56:48Z",
+    "pushed_at": "2026-12-28T07:53:12Z",
+    "updated_at": "2026-12-29T17:33:34Z",
+    "size_kb": 46875,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://github.com/bndrwe/bob/releases/latest",
+    "url": "https://github.com/Bndrwe/bob",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 77,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 481.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向AI 智能体的3D 模型 ing, lighting 与渲染引擎。One 小巧文件, 无 dependencies。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向AI 智能体的3D 模型 ing, lighting 与渲染引擎。One 小巧文件, 无 dependencies。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "anomalyco/bloodshot",
+    "owner": "anomalyco",
+    "owner_type": "Organization",
+    "name": "bloodshot",
+    "desc": "A code-first film studio written in Blood",
+    "lang": "C",
+    "stars": 6610,
+    "forks": 363,
+    "watchers": 27,
+    "open_issues": 88,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-12-25T22:13:37Z",
+    "pushed_at": "2026-12-29T17:04:45Z",
+    "updated_at": "2026-12-29T17:36:09Z",
+    "size_kb": 39754,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "default_branch": "dev",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 67,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 2203.3333333333335,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：3 天涨到 6,610 星（日均 2,203），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A code-first film studio written in Blood",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "代码-先 film studio 编写在 Blood",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：代码-先 film studio 编写在 Blood",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "owner": "wrong-nebula",
+    "owner_type": "User",
+    "name": "sculta",
+    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "lang": "Rust",
+    "stars": 41768,
+    "forks": 3193,
+    "watchers": 121,
+    "open_issues": 277,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp",
+     "rust",
+     "step"
+    ],
+    "created_at": "2026-12-02T18:09:07Z",
+    "pushed_at": "2026-12-29T09:22:53Z",
+    "updated_at": "2026-12-29T17:35:07Z",
+    "size_kb": 40445,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "命令行",
+    "velocity": 1606.4615384615386,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "星速可疑：26 天涨到 41,768 星（日均 1,606），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-12-08",
+    "seen_last": "2026-12-23",
+    "analy": {
+     "zh": "1.2 MB pure-Rust 3D 模型 ing 引擎面向 AI 智能体, independent 替代品到 headless Blender: B-rep 模型 ing, 命令行工具, 与 MCP 服务器",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：1.2 MB pure-Rust 3D 模型 ing 引擎面向 AI 智能体, independent 替代品到 headless Blender: B-rep 模型 ing, 命令行工具, 与 MCP 服务器",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "mrnote-ai/MRNote",
+    "owner": "mrnote-ai",
+    "owner_type": "User",
+    "name": "MRNote",
+    "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "lang": "TypeScript",
+    "stars": 4802,
+    "forks": 279,
+    "watchers": 180,
+    "open_issues": 2,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai",
+     "app",
+     "crdt",
+     "docx",
+     "editor",
+     "electron",
+     "knowledge-base",
+     "markdown",
+     "mcp",
+     "miro",
+     "notes",
+     "notion",
+     "notion-alternative",
+     "office-suite",
+     "pptx",
+     "table",
+     "whiteboard",
+     "wiki",
+     "workspace",
+     "xlsx"
+    ],
+    "created_at": "2026-12-02T12:46:30Z",
+    "pushed_at": "2026-12-20T16:28:04Z",
+    "updated_at": "2026-12-29T17:29:21Z",
+    "size_kb": 196544,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://mr-note.com",
+    "url": "https://github.com/mrnote-ai/MRNote",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 55,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 177.85185185185185,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "出东西了带不走",
+     "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要整理归档资料的人",
+     "buyer_tag": "文档",
+     "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "There 能 be 更多 than Notion, Miro 与 Microsoft Office。MR 笔记是 next-gen AI workspace brings 写作, drawing, planning 与 real Word, Excel, PowerPoint 与 PDF 编辑全部 together。构建在开源编辑器, collaborative 与 ready 到使用。MR Office (5k+ stars 在 GitHub)的MR 笔记 grew out。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：There 能 be 更多 than Notion, Miro 与 Microsoft Office。MR 笔记是 next-gen AI workspace brings 写作, drawing, planning 与 real Word, Excel, PowerPoint 与 PDF 编辑全部 together。构建在开源编辑器, collaborative 与 ready 到使用。MR Office (5k+ stars 在 GitHub)的MR 笔记 grew out。",
+     "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要整理归档资料的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 360475,
+    "reason": "6 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 360475,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 277327
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 175607
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 129958,
+    "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 129958,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "infiniflow/ragflow",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 96521
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 88975
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 46874,
+    "reason": "6 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 46874,
+    "reason": "综合 79 分（A 级），名额有限，这一期没进",
+    "score": 79
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 44807
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 34300
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30845,
+    "reason": "4 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30845,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 29853,
+    "reason": "6 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 29853,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 23552,
+    "reason": "5 天前（2026-12-25）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 23552,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "HeyPuter/everything",
+    "stars": 16972,
+    "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HeyPuter/everything",
+    "stars": 16972,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "google/or-tools",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 16848
+   },
+   {
+    "full_name": "NVIDIA/NOCA",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 14391
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 12627,
+    "reason": "4 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 12627,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "google/GNM",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 11340
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 9984
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9347,
+    "reason": "3 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9347,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "anthropics/sandbox-runtime",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 8722
+   },
+   {
+    "full_name": "21ar/open-ui",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 6339
+   },
+   {
+    "full_name": "thisnick/agent-wechat",
+    "stars": 5012,
+    "reason": "1 天前（2026-12-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "thisnick/agent-wechat",
+    "stars": 5012,
+    "reason": "综合 73 分（A 级），名额有限，这一期没进",
+    "score": 73
+   },
+   {
+    "full_name": "RitOnchain/awesome-claude-trading",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 4861
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "stars": 4511,
+    "reason": "4 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "stars": 4511,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-30",
+ "archived_at": "2026-12-30T01:37:25"
+}

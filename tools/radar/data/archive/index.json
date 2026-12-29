@@ -545,7 +545,28 @@
     "jonathanmuller/NoModem",
     "tiann/iDroid"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 65,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "kalil0321/reverse-api-engineer",
+    "Leonxlnx/cinetic",
+    "hacksider/Deep-Live-Cam",
+    "fastrepl/anarlog",
+    "pbakaus/impeccable",
+    "shinyobjectz/raea",
+    "Bndrwe/bob",
+    "anomalyco/bloodshot",
+    "wrong-nebula/sculta",
+    "mrnote-ai/MRNote"
+   ]
   }
  ],
- "updated_at": "2026-12-29T01:23:36"
+ "updated_at": "2026-12-30T01:37:25"
 }
