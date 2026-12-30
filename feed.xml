@@ -7,6 +7,13 @@
     <language>zh-CN</language>
     <atom:link href="https://fishseven.github.io/SideStar/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>2026-12-31 · ai-pose-gallery-zh · Decepticon · skills</title>
+      <link>https://fishseven.github.io/SideStar/</link>
+      <guid isPermaLink="false">sidestar-2026-12-31</guid>
+      <pubDate>2026-12-31T06:00:00+08:00</pubDate>
+      <description>今日 10 个项目，合计 +9,189 star，其中 3 个 10 分钟内能试。头部：ai-pose-gallery-zh · Decepticon · skills。</description>
+    </item>
+    <item>
       <title>2026-12-30 · reverse-api-engineer · cinetic · Deep-Live-Cam</title>
       <link>https://fishseven.github.io/SideStar/</link>
       <guid isPermaLink="false">sidestar-2026-12-30</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="false">sidestar-2026-12-12</guid>
       <pubDate>2026-12-12T06:00:00+08:00</pubDate>
       <description>今日 10 个项目，合计 +19,002 star，其中 0 个 10 分钟内能试。头部：Strata · magnitude · fframes。</description>
-    </item>
-    <item>
-      <title>2026-12-11 · Strata · archify · openworker</title>
-      <link>https://fishseven.github.io/SideStar/</link>
-      <guid isPermaLink="false">sidestar-2026-12-11</guid>
-      <pubDate>2026-12-11T06:00:00+08:00</pubDate>
-      <description>今日 10 个项目，合计 +21,101 star，其中 0 个 10 分钟内能试。头部：Strata · archify · openworker。</description>
     </item>
   </channel>
 </rss>

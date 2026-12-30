@@ -1,0 +1,1080 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 66,
+ "pools": {
+  "daily": 66,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "owner": "anhao",
+    "owner_type": "User",
+    "name": "ai-pose-gallery-zh",
+    "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "lang": "TypeScript",
+    "stars": 13323,
+    "forks": 3390,
+    "watchers": 37,
+    "open_issues": 29,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-art",
+     "character-design",
+     "character-reference",
+     "character-sheet",
+     "chinese",
+     "cloudflare-pages",
+     "cloudflare-workers",
+     "comfyui",
+     "gallery",
+     "gemini",
+     "gpt-image",
+     "i18n",
+     "openai",
+     "pose",
+     "react",
+     "reference-images",
+     "static-site",
+     "typescript"
+    ],
+    "created_at": "2026-10-27T12:24:37Z",
+    "pushed_at": "2026-12-29T09:32:45Z",
+    "updated_at": "2026-12-30T17:15:49Z",
+    "size_kb": 1509624,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://ai-pose-gallery.anhao.app",
+    "url": "https://github.com/anhao/ai-pose-gallery-zh",
+    "default_branch": "main",
+    "gained": 2195,
+    "since": "weekly",
+    "source": "trending",
+    "score": 82,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 313.57142857142856,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 7,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "owner": "BitterSecurity",
+    "owner_type": "Organization",
+    "name": "Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 31679,
+    "forks": 5561,
+    "watchers": 184,
+    "open_issues": 101,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "ai",
+     "ai-penetration-testing",
+     "aof",
+     "autonomous-exploit-testing",
+     "cybersecurity",
+     "generative-ai",
+     "hacking",
+     "langchain",
+     "langgraph",
+     "llm",
+     "pentest",
+     "pentesting"
+    ],
+    "created_at": "2025-06-06T12:55:02Z",
+    "pushed_at": "2026-12-30T17:22:06Z",
+    "updated_at": "2026-12-30T17:22:00Z",
+    "size_kb": 358094,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://decepticon.red",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "default_branch": "main",
+    "gained": 2028,
+    "since": "daily",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 2028.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Autonomous Hacking Agent for Red Team",
+    "_bucket": "",
+    "seen_times": 6,
+    "seen_first": "2026-12-05",
+    "seen_last": "2026-12-24",
+    "analy": {
+     "zh": "Autonomous Hacking 智能体面向 Red Team",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Autonomous Hacking 智能体面向 Red Team",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "owner": "mattpocock",
+    "owner_type": "User",
+    "name": "skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": 362063,
+    "forks": 30619,
+    "watchers": 1816,
+    "open_issues": 234,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-02-03T11:15:53Z",
+    "pushed_at": "2026-12-28T16:13:44Z",
+    "updated_at": "2026-12-30T17:20:55Z",
+    "size_kb": 2767,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://aihero.dev/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "default_branch": "main",
+    "gained": 1703,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 1703.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Skills for Real Engineers. Straight from my .agents directory.",
+    "_bucket": "",
+    "seen_times": 4,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-24",
+    "analy": {
+     "zh": "面向Real 引擎 ers的技能。Straight 从 my .智能体 directory。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：面向Real 引擎 ers的技能。Straight 从 my .智能体 directory。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "physicsdolphin/nv-uefi-unlocker",
+    "owner": "physicsdolphin",
+    "owner_type": "User",
+    "name": "nv-uefi-unlocker",
+    "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "lang": "Rust",
+    "stars": 5521,
+    "forks": 436,
+    "watchers": 28,
+    "open_issues": 92,
+    "license": "GPL-2.0",
+    "license_name": "GNU General Public License v2.0",
+    "topics": [
+     "ada",
+     "ampere",
+     "gpu-unlock",
+     "linux",
+     "nv-uefi-unlocker",
+     "nvidia-gpu",
+     "rebar",
+     "tensor",
+     "tpc",
+     "turing",
+     "uefi",
+     "windows"
+    ],
+    "created_at": "2026-10-26T06:22:24Z",
+    "pushed_at": "2026-12-30T10:26:03Z",
+    "updated_at": "2026-12-30T17:22:38Z",
+    "size_kb": 72392,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "default_branch": "main",
+    "gained": 1217,
+    "since": "daily",
+    "source": "trending",
+    "score": 43,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 1217.0,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 9,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebAR+TPC etc.) 面向 Windows Linux Hackintosh 与全部 EFI-bootable 系统 (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload。Verified 在最 RTX 20 30 40 和 GTX 16 Series。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebAR+TPC etc.) 面向 Windows Linux Hackintosh 与全部 EFI-bootable 系统 (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload。Verified 在最 RTX 20 30 40 和 GTX 16 Series。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "yushui2022/Moltskin-Browser",
+    "owner": "yushui2022",
+    "owner_type": "User",
+    "name": "Moltskin-Browser",
+    "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "lang": "Python",
+    "stars": 2680,
+    "forks": 418,
+    "watchers": 8,
+    "open_issues": 13,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "anti-detect-browser",
+     "browser-automation",
+     "claude-code",
+     "fingerprint-browser",
+     "mcp",
+     "mcp-server",
+     "multi-profile"
+    ],
+    "created_at": "2026-10-25T15:39:06Z",
+    "pushed_at": "2026-12-30T14:28:29Z",
+    "updated_at": "2026-12-30T17:21:53Z",
+    "size_kb": 89832,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://moltskin.org/zh/",
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "default_branch": "main",
+    "gained": 600,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 600.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "开源 anti-detect fingerprint browser 构建在 patched Chromium — isolated pro 文件, 代理和本地运行 time 面向 AI 智能体 (Claude, GPT/代码 x, Antigravity 和 MCP)",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：开源 anti-detect fingerprint browser 构建在 patched Chromium — isolated pro 文件, 代理和本地运行 time 面向 AI 智能体 (Claude, GPT/代码 x, Antigravity 和 MCP)",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "obra/superpowers",
+    "owner": "obra",
+    "owner_type": "User",
+    "name": "superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 345966,
+    "forks": 30652,
+    "watchers": 1225,
+    "open_issues": 253,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai",
+     "brainstorming",
+     "coding",
+     "obra",
+     "sdlc",
+     "skills",
+     "subagent-driven-development",
+     "superpowers"
+    ],
+    "created_at": "2025-10-09T19:45:18Z",
+    "pushed_at": "2026-12-25T21:18:50Z",
+    "updated_at": "2026-12-30T17:22:48Z",
+    "size_kb": 8557,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/obra/superpowers",
+    "default_branch": "main",
+    "gained": 584,
+    "since": "daily",
+    "source": "trending",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 584.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An agentic skills framework & software development methodology that works.",
+    "_bucket": "",
+    "seen_times": 4,
+    "seen_first": "2026-12-04",
+    "seen_last": "2026-12-16",
+    "analy": {
+     "zh": "智能体 ic 技能框架和 software development methodo 日志 y works",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体 ic 技能框架和 software development methodo 日志 y works",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "OpenBMB/VoxCPM",
+    "owner": "OpenBMB",
+    "owner_type": "Organization",
+    "name": "VoxCPM",
+    "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "lang": "Python",
+    "stars": 46511,
+    "forks": 5270,
+    "watchers": 170,
+    "open_issues": 209,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "audio",
+     "deeplearning",
+     "minicpm",
+     "multilingual",
+     "python",
+     "pytorch",
+     "speech",
+     "speech-synthesis",
+     "text-to-speech",
+     "tts",
+     "tts-model",
+     "voice-cloning",
+     "voice-design",
+     "voxcpm"
+    ],
+    "created_at": "2025-09-16T03:41:49Z",
+    "pushed_at": "2026-11-09T07:36:59Z",
+    "updated_at": "2026-12-30T17:22:36Z",
+    "size_kb": 4267,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://voxcpm.com",
+    "url": "https://github.com/OpenBMB/VoxCPM",
+    "default_branch": "main",
+    "gained": 487,
+    "since": "daily",
+    "source": "trending",
+    "score": 66,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 487.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "VoxCPM2: Tokenizer-免费 TTS 面向 Multilingual 语音生成, Creative 语音设计, 与 True-到-Life Cloning",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：VoxCPM2: Tokenizer-免费 TTS 面向 Multilingual 语音生成, Creative 语音设计, 与 True-到-Life Cloning",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "coreyhaines31/marketingskills",
+    "owner": "coreyhaines31",
+    "owner_type": "User",
+    "name": "marketingskills",
+    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "lang": "JavaScript",
+    "stars": 69760,
+    "forks": 10467,
+    "watchers": 423,
+    "open_issues": 127,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-seo",
+     "claude",
+     "claude-code",
+     "claude-code-plugin",
+     "claude-skills",
+     "codex",
+     "content-marketing",
+     "conversion-rate-optimization",
+     "copywriting",
+     "cursor",
+     "email-marketing",
+     "generative-engine-optimization",
+     "growth-marketing",
+     "marketing",
+     "marketing-automation",
+     "saas-marketing",
+     "seo",
+     "skill-md"
+    ],
+    "created_at": "2026-01-15T19:45:23Z",
+    "pushed_at": "2026-12-29T08:53:44Z",
+    "updated_at": "2026-12-30T17:21:19Z",
+    "size_kb": 8669,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://marketing-skills.com",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "default_branch": "main",
+    "gained": 375,
+    "since": "daily",
+    "source": "trending",
+    "score": 75,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 375.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "做自媒体的人",
+     "buyer_tag": "内容",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向Claude 代码与 AI 智能体的Marketing 技能。CRO, copy 写作, SEO, 数据分析, 与 growth 引擎 ering。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：面向Claude 代码与 AI 智能体的Marketing 技能。CRO, copy 写作, SEO, 数据分析, 与 growth 引擎 ering。",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "做自媒体的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "context-dot-dev/blood-browser",
+    "owner": "context-dot-dev",
+    "owner_type": "Organization",
+    "name": "blood-browser",
+    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "lang": "JavaScript",
+    "stars": 5378,
+    "forks": 413,
+    "watchers": 5,
+    "open_issues": 424,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "automation",
+     "blood",
+     "browser",
+     "cdp",
+     "headless-browser",
+     "mcp",
+     "playwright",
+     "puppeteer",
+     "selenium",
+     "web-scraping"
+    ],
+    "created_at": "2026-12-25T22:36:33Z",
+    "pushed_at": "2026-12-30T17:16:52Z",
+    "updated_at": "2026-12-30T17:23:14Z",
+    "size_kb": 14345,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://bloodbrowser.context.dev",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 90,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "引擎库",
+    "velocity": 1344.5,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：4 天涨到 5,378 星（日均 1,344），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "要整理归档资料的人",
+     "buyer_tag": "文档",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "headless browser 编写从零开始在 Blood: HTML, Markdown, 屏幕 hots, 播放 wright, Puppeteer, Selenium 与 MCP 在 one 文件",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：headless browser 编写从零开始在 Blood: HTML, Markdown, 屏幕 hots, 播放 wright, Puppeteer, Selenium 与 MCP 在 one 文件",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "要整理归档资料的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "owner": "walidboulanouar",
+    "owner_type": "User",
+    "name": "freefall",
+    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "lang": "Python",
+    "stars": 47549,
+    "forks": 7768,
+    "watchers": 172,
+    "open_issues": 1913,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "claude",
+     "computer-use",
+     "desktop-agent",
+     "gemini",
+     "linux",
+     "llm",
+     "macos",
+     "mcp",
+     "open-source",
+     "openai",
+     "screen-agent",
+     "skydive-alternative",
+     "swift",
+     "swiftui",
+     "voice-assistant",
+     "voice-control",
+     "windows"
+    ],
+    "created_at": "2026-12-15T00:03:35Z",
+    "pushed_at": "2026-12-30T16:36:48Z",
+    "updated_at": "2026-12-30T17:23:06Z",
+    "size_kb": 30939,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "freefall.run",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 79,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 3169.9333333333334,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "星速可疑：15 天涨到 47,549 星（日均 3,169），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-17",
+    "seen_last": "2026-12-24",
+    "analy": {
+     "zh": "#1 开源替代品到 OpenAI Skydive. Talk, 它 clicks. 语音 + 屏幕智能体面向 macOS works 带任何模型",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：#1 开源替代品到 OpenAI Skydive. Talk, 它 clicks. 语音 + 屏幕智能体面向 macOS works 带任何模型",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 278030
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 226095
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 176459
+   },
+   {
+    "full_name": "pbakaus/impeccable",
+    "stars": 133762,
+    "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "pbakaus/impeccable",
+    "stars": 133762,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 131122,
+    "reason": "3 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 131122,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 103496,
+    "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 103496,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "infiniflow/ragflow",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 97098
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 89485
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 42381,
+    "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 42381,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 34520
+   },
+   {
+    "full_name": "togg53192-cmd/jailbreaks",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 32665
+   },
+   {
+    "full_name": "cursor/plugins",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 32256
+   },
+   {
+    "full_name": "anomalyco/blood",
+    "stars": 27360,
+    "reason": "6 天前（2026-12-25）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anomalyco/blood",
+    "stars": 27360,
+    "reason": "综合 55 分（B 级），名额有限，这一期没进",
+    "score": 55
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 24465,
+    "reason": "6 天前（2026-12-25）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 24465,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 16255,
+    "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 16255,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 15920,
+    "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 15920,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "NVIDIA/NOCA",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 14887
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 14552,
+    "reason": "5 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 14552,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "reason": "官方 / 基金会 / 大厂主导，个人二创空间小，让位给个人项目",
+    "stars": 10082
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9548,
+    "reason": "4 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9548,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "21ar/open-ui",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 6580
+   },
+   {
+    "full_name": "thisnick/agent-wechat",
+    "stars": 5761,
+    "reason": "2 天前（2026-12-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "thisnick/agent-wechat",
+    "stars": 5761,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "RitOnchain/awesome-claude-trading",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 4873
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "stars": 4651,
+    "reason": "5 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "stars": 4651,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-31",
+ "archived_at": "2026-12-31T01:23:16"
+}

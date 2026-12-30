@@ -168,14 +168,15 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-31"
    ],
-   "times": 4,
-   "last": "2026-12-16",
+   "times": 5,
+   "last": "2026-12-31",
    "tabs": [
     "daily"
    ],
-   "stars": 338415,
+   "stars": 345966,
    "focus": ""
   },
   "p-e-w/heretic": {
@@ -210,14 +211,15 @@
     "2026-12-04",
     "2026-12-16",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-31"
    ],
-   "times": 4,
-   "last": "2026-12-24",
+   "times": 5,
+   "last": "2026-12-31",
    "tabs": [
     "daily"
    ],
-   "stars": 356041,
+   "stars": 362063,
    "focus": ""
   },
   "cursor/plugins": {
@@ -294,14 +296,15 @@
     "2026-12-18",
     "2026-12-20",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-31"
    ],
-   "times": 6,
-   "last": "2026-12-24",
+   "times": 7,
+   "last": "2026-12-31",
    "tabs": [
     "daily"
    ],
-   "stars": 23002,
+   "stars": 31679,
    "focus": ""
   },
   "Eynnzerr/TelemetryCleaner": {
@@ -1430,14 +1433,15 @@
    "first": "2026-12-17",
    "dates": [
     "2026-12-17",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-31"
    ],
-   "times": 2,
-   "last": "2026-12-24",
+   "times": 3,
+   "last": "2026-12-31",
    "tabs": [
     "daily"
    ],
-   "stars": 41348,
+   "stars": 47549,
    "focus": ""
   },
   "saadkamal/opensky": {
@@ -2272,7 +2276,85 @@
    ],
    "stars": 4802,
    "focus": ""
+  },
+  "anhao/ai-pose-gallery-zh": {
+   "first": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "times": 1,
+   "last": "2026-12-31",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 13323,
+   "focus": ""
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+   "first": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "times": 1,
+   "last": "2026-12-31",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5521,
+   "focus": ""
+  },
+  "yushui2022/Moltskin-Browser": {
+   "first": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "times": 1,
+   "last": "2026-12-31",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 2680,
+   "focus": ""
+  },
+  "OpenBMB/VoxCPM": {
+   "first": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "times": 1,
+   "last": "2026-12-31",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 46511,
+   "focus": ""
+  },
+  "coreyhaines31/marketingskills": {
+   "first": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "times": 1,
+   "last": "2026-12-31",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 69760,
+   "focus": ""
+  },
+  "context-dot-dev/blood-browser": {
+   "first": "2026-12-31",
+   "dates": [
+    "2026-12-31"
+   ],
+   "times": 1,
+   "last": "2026-12-31",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5378,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-30T01:37:25"
+ "updated_at": "2026-12-31T01:23:16"
 }

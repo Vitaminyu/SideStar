@@ -566,7 +566,28 @@
     "wrong-nebula/sculta",
     "mrnote-ai/MRNote"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 66,
+   "daily": 10,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "anhao/ai-pose-gallery-zh",
+    "BitterSecurity/Decepticon",
+    "mattpocock/skills",
+    "physicsdolphin/nv-uefi-unlocker",
+    "yushui2022/Moltskin-Browser",
+    "obra/superpowers",
+    "OpenBMB/VoxCPM",
+    "coreyhaines31/marketingskills",
+    "context-dot-dev/blood-browser",
+    "walidboulanouar/freefall"
+   ]
   }
  ],
- "updated_at": "2026-12-30T01:37:25"
+ "updated_at": "2026-12-31T01:23:16"
 }
