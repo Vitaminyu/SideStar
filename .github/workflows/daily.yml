@@ -17,6 +17,8 @@ on:
   schedule:
     # 主跑：北京 06:00
     - cron: "0 22 * * *"
+    # 飞书推送档：北京 14:45（只推不抓，gate 会挡掉抓取）
+    - cron: "45 6 * * *"
     # 兜底：北京 09:00 / 12:00 / 15:00 / 18:00
     - cron: "0 1 * * *"
     - cron: "0 4 * * *"
@@ -135,3 +137,12 @@ jobs:
             git commit -m "data: $(date +%F) 涨星榜"
             git push
           fi
+
+      # 飞书推送：只在 cron 45 6 * * *（北京 14:45）那档发送。
+      # 其余四档不带 :45，小时数不是 14 就跳过，不会误推。
+      - name: 飞书推送（北京 14:45）
+        run: |
+          H=$(date +%H)
+          if [ "$H" != "14" ]; then echo "非 14 点档，跳过推送"; exit 0; fi
+          if [ -z "${{ secrets.FEISHU_WEBHOOK }}" ]; then echo "::warning::FEISHU_WEBHOOK 未配置，跳过推送"; exit 0; fi
+          FEISHU_WEBHOOK="${{ secrets.FEISHU_WEBHOOK }}" python push_feishu.py
